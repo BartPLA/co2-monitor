@@ -11,7 +11,8 @@ Firmware for a desk air-quality monitor that shows the CO₂ level of your room 
 - 🚦 **LED ring** shows the air quality in colour (see below).
 - 📶 **Optional:** log your measurements to a free [IoTPlotter](https://iotplotter.com) feed once a minute over WiFi. Set one line to 0 and the monitor works completely without WiFi.
 
-## ℹ️ Changelog: Added co2_monitor_cob for ws2812b 160leds/meter strip. (co2_monitor_makerworld has no changes and is 60leds/meter)
+## ℹ️ Changelog: 
+2026-12-15: Added co2_monitor_cob for ws2812b 160leds/meter strip. (co2_monitor_makerworld has no changes and is 60leds/meter)
 
 ## 🚦 LED colours
 
